@@ -7,7 +7,7 @@ https://github.com/xfalyosha-web/runbox7
 | Artifact | SHA-256 |
 |---|---|
 | Runbox-Files-MajorFeature_audit_v5.zip (4,212,895 B, 689 files) | `81ea319980466d1350f902ff8df67f96244990c5bce38f108c0e0b7690be567c` |
-| Runbox-Files-MajorFeature_submission_kit_audit_v5.zip (323,587 B) | `14a7d4561f0bff37de4319d976351f6567648b447e6c0c821aacdbff7946f283` |
+| Runbox-Files-MajorFeature_submission_kit_audit_v5.zip (323,587 B) | `947153c098da0b29f25b377c663558116b7db77e95fd0dca9a411e1481e47509` |
 
 The **audit bundle** contains: full source of the approved commit, all 44
 format-patch commits from upstream master, raw CI/red-green logs for every
